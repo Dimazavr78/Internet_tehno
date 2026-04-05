@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop - Интернет-магазин техники</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="logo">
+            <h1><a href="#" data-page="home">TechShop</a></h1>
+            <p>Магазин современной техники</p>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="index2.html" data-page="home" class="active"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="catalog.html" data-page="catalog"><i class="fas fa-th"></i> Каталог</a></li>
+                <li><a href="promo.html" data-page="promo"><i class="fas fa-percent"></i> Акции</a></li>
+                
+                <!-- Авторизованный пользователь -->
+                <div id="user-menu" style="display: none;">
+                    <li><a href="#" data-page="account"><i class="fas fa-user"></i> <span id="user-name"></span></a></li>
+                    <li>
+                        <a href="#" data-page="cart">
+                            <i class="fas fa-shopping-cart"></i> Корзина
+                            <span id="cart-count" class="cart-count"></span>
+                        </a>
+                    </li>
+                </div>
+                
+                <!-- Неавторизованный пользователь -->
+                <div id="auth-links" style="display: flex;">
+                    <li><a href="#" data-page="login"><i class="fas fa-sign-in-alt"></i> Войти</a></li>
+                    <li><a href="#" data-page="register"><i class="fas fa-user-plus"></i> Регистрация</a></li>
+                    <li>
+                        <a href="#" data-page="cart">
+                            <i class="fas fa-shopping-cart"></i> Корзина
+                            <span id="cart-count-unauth" class="cart-count"></span>
+                        </a>
+                    </li>
+                </div>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основной контент -->
+    <main id="main-content">
+        <!-- Контент загружается динамически -->
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Загрузка...</p>
+        </div>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>TechShop</h4>
+                <p>© 2025 Все права защищены</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>+7 (495) 123-45-67</p>
+                <p>info@techshop.ru</p>
+            </div>
+            <div class="footer-section">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно оформления заказа -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Оформление заказа</h2>
+            <form id="checkout-form">
+                <div class="form-group">
+                    <label>Адрес доставки</label>
+                    <input type="text" id="address" required>
+                </div>
+                <div class="form-group">
+                    <label>Способ оплаты</label>
+                    <select id="payment-method" required>
+                        <option value="card">Банковская карта</option>
+                        <option value="cash">Наличными при получении</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary">Подтвердить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Подключение скриптов -->
+    <script src="js/api.js"></script>
+    <script src="js/sscript.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

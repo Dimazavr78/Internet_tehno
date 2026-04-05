@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров - TechShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Общая шапка -->
+    <header>
+        <div class="logo">
+            <h1>TechShop</h1>
+            <p>Магазин современной техники</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="Index.html"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="catalog.html"><i class="fas fa-shopping-cart"></i> Каталог</a></li>
+                <li><a href="promo.html"><i class="fas fa-percent"></i> Акции</a></li>
+                <li><a href="lk.html"><i class="fas fa-info-circle"></i> Личный кабинет</a></li>
+                <li><a href="contacts.html"><i class="fas fa-phone"></i> Контакты</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Корзина</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="catalog-page">
+        <h1>Каталог товаров</h1>
+        
+        <!-- Фильтры -->
+        <div class="filters">
+            <select>
+                <option>Все категории</option>
+                <option>Смартфоны</option>
+                <option>Ноутбуки</option>
+                <option>Телевизоры</option>
+            </select>
+            <select>
+                <option>Сортировка</option>
+                <option>По цене (дешевле)</option>
+                <option>По цене (дороже)</option>
+                <option>По популярности</option>
+            </select>
+        </div>
+
+        <!-- Сетка товаров -->
+        <div class="catalog-grid">
+            <!-- Товар 1 -->
+            <div class="catalog-item" style="position: absolute; top: 900px; left: 50px; width: 250px;">
+                <img src="smartphone.jpg" alt="Смартфон">
+                <h3>Смартфон Premium X</h3>
+                <p>6.7" OLED, 512 ГБ</p>
+                <p class="price">34 999 ₽</p>
+                <button>В корзину</button>
+            </div>
+
+            <!-- Товар 2 -->
+            <div class="catalog-item" style="position: absolute; top: 1000px; left: 650px; width: 500px;">
+                <img src="laptop.jpg" alt="Ноутбук">
+                <h3>Ноутбук Gaming Pro</h3>
+                <p>RTX 4070, 32 ГБ ОЗУ</p>
+                <p class="price">89 999 ₽</p>
+                <button>В корзину</button>
+            </div>
+
+            <!-- Добавьте остальные товары -->
+        </div>
+    </main>
+
+    <!-- Общий подвал -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>TechShop</h4>
+                <p>© 2025 Все права защищены</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>+7 (495) 123-45-67</p>
+                <p>info@techshop.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
